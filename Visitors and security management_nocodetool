@@ -1,0 +1,19 @@
+project link :
+https://9000-firebase-studio-1764323450040.cluster-y75up3teuvc62qmnwys4deqv6y.cloudworkstations.dev
+project description :
+Visitor & Security Management
+
+Residents can:
+
+Generate visitor pass (QR code)
+
+Approve visitor entry
+
+Track deliveries
+
+
+Security guards can:
+
+Scan QR
+
+Check-in / check-out visitors
